@@ -1,0 +1,48 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/* Group Selector */
+h2, h3 {
+    color: darkgreen;
+    margin-bottom: 10px;
+}
+
+/* Class Selector */
+.section-box {
+    border: 2px solid #888;
+    padding: 15px;
+    margin: 15px;
+    background-color: #f4f4f4;
+}
+
+/* ID Selector */
+#student-name {
+    color: maroon;
+    font-weight: bold;
+}
+
+/* Descendant Selectors */
+.course-list li {
+    color: navy;
+    margin-left: 20px;
+}
+
+.hobby-list li {
+    color: purple;
+    margin-left: 20px;
+}
